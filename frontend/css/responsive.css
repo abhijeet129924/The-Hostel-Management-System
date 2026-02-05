@@ -1,0 +1,60 @@
+/hostel-management-system/hostel-management-system/frontend/css/responsive.css
+
+/* Responsive styles for the hostel management system */
+
+/* Mobile styles */
+@media (max-width: 768px) {
+    body {
+        font-size: 14px;
+    }
+    
+    .navbar {
+        flex-direction: column;
+    }
+
+    .container {
+        padding: 10px;
+    }
+
+    .card {
+        margin: 10px 0;
+    }
+}
+
+/* Tablet styles */
+@media (min-width: 769px) and (max-width: 1024px) {
+    body {
+        font-size: 16px;
+    }
+
+    .navbar {
+        flex-direction: row;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    .card {
+        margin: 15px 0;
+    }
+}
+
+/* Desktop styles */
+@media (min-width: 1025px) {
+    body {
+        font-size: 18px;
+    }
+
+    .navbar {
+        flex-direction: row;
+    }
+
+    .container {
+        padding: 30px;
+    }
+
+    .card {
+        margin: 20px 0;
+    }
+}

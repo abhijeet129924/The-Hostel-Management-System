@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <h1 id="welcome-message">Welcome Student</h1>
+        <div class="profile-container">
+            <div class="profile-circle" id="profileIcon">U</div>
+            <div class="profile-dropdown" id="profileDropdown">
+                <h3>Your Profile</h3>
+                <div id="profile-info">
+                    <!-- Profile details will be loaded here by JS -->
+                </div>
+                <button id="studentLogout" class="logout-btn">Logout</button>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section>
+            <h2>Welcome to your Dashboard</h2>
+            <p>Click the profile icon in the top right corner to view your details.</p>
+            <!-- Add other dashboard content here like Room Application status -->
+            
+            <div class="card" style="margin-top: 20px;">
+                <h3>My Roommates</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Room Number</th>
+                        </tr>
+                    </thead>
+                    <tbody id="roommatesTableBody"></tbody>
+                </table>
+            </div>
+
+            <!-- New Sections: Facilities, Rules, Complaints, Contact -->
+            <div class="card" style="margin-top: 20px;">
+                <div class="tabs-nav">
+                    <button class="tab-btn active" data-tab="facilities">Facilities Information</button>
+                    <button class="tab-btn" data-tab="rules">Rules & Regulation</button>
+                    <button class="tab-btn" data-tab="complaints">Register Complaints</button>
+                    <button class="tab-btn" data-tab="contact">Contact & Support</button>
+                </div>
+
+                <div id="facilities" class="tab-content active">
+                    <h3>Hostel Facilities</h3>
+                    <ul>
+                        <li>24/7 Wi-Fi Connectivity</li>
+                        <li>Hot and Cold Water Supply</li>
+                        <li>Common Room with TV and Indoor Games</li>
+                        <li>Gymnasium</li>
+                        <li>Library and Study Hall</li>
+                        <li>Laundry Service</li>
+                        <li>24/7 Security and CCTV Surveillance</li>
+                    </ul>
+                </div>
+
+                <div id="rules" class="tab-content">
+                    <h3>Rules & Regulations</h3>
+                    <ol>
+                        <li>Students must return to the hostel by 10:00 PM.</li>
+                        <li>Silence must be maintained during study hours (8:00 PM - 11:00 PM).</li>
+                        <li>Ragging is strictly prohibited and is a punishable offense.</li>
+                        <li>Alcohol, drugs, and smoking are strictly banned inside the hostel premises.</li>
+                        <li>Outsiders are not allowed in the hostel rooms without prior permission.</li>
+                        <li>Keep your rooms and surroundings clean.</li>
+                        <li>Switch off lights and fans when leaving the room.</li>
+                    </ol>
+                </div>
+
+                <div id="complaints" class="tab-content">
+                    <h3>Register a Complaint</h3>
+                    <form id="complaintForm">
+                        <div style="margin-bottom: 15px;">
+                            <label style="display:block; margin-bottom:5px;">Subject:</label>
+                            <input type="text" id="complaintSubject" class="form-control" required placeholder="Brief subject of your complaint">
+                        </div>
+                        <div style="margin-bottom: 15px;">
+                            <label style="display:block; margin-bottom:5px;">Description:</label>
+                            <textarea id="complaintDescription" rows="4" class="form-control" required placeholder="Describe your issue in detail..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Submit Complaint</button>
+                    </form>
+                </div>
+
+                <div id="contact" class="tab-content">
+                    <h3>Contact & Support</h3>
+                    <p><strong>Warden Name:</strong> <span id="wardenName">Pending...</span></p>
+                    <p><strong>Contact Number:</strong> <span id="wardenContact">Pending...</span></p>
+                    <p><strong>Emergency Contact:</strong> +1-234-567-890</p>
+                    <p><strong>Email Support:</strong> support@hostel.com</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="../js/student.js"></script>
+</body>
+</html>

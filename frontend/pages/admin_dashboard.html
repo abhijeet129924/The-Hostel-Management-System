@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <script src="../js/admin.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Admin Dashboard</h1>
+        <nav>
+            <ul>
+                <li><a href="student_dashboard.html">Student Dashboard</a></li>
+                <li><a href="#" id="adminLogout">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="student-management">
+            <h2>Manage Students</h2>
+            <button id="view-students">View Students</button>
+            <button id="add-student">Add Student</button>
+            <div id="student-list">
+                <table border="1" style="width: 100%; border-collapse: collapse; margin-top: 10px;">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="studentTable"></tbody>
+                </table>
+            </div>
+        </section>
+        <section id="room-management">
+            <h2>Manage Rooms</h2>
+            <button id="view-rooms">View Rooms</button>
+            <button id="allocate-room">Allocate Room</button>
+            
+            <!-- Allocation Form (Hidden by default) -->
+            <div id="allocation-form" class="card" style="display: none; margin-top: 20px;">
+                <h3>Assign Room to Student</h3>
+                <div class="form-group">
+                    <label for="alloc-student-id">Student ID:</label>
+                    <input type="number" id="alloc-student-id" placeholder="Enter Student ID">
+                </div>
+                <div class="form-group">
+                    <label for="alloc-room-number">Room Number:</label>
+                    <input type="text" id="alloc-room-number" placeholder="Enter Room Number">
+                </div>
+                <button id="submit-allocation">Confirm Allocation</button>
+            </div>
+
+            <div id="room-list"></div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 Hostel Management System</p>
+    </footer>
+</body>
+</html>
